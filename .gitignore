@@ -1,0 +1,15 @@
+dist/
+node_modules/
+.vercel/
+artifacts/*
+!artifacts/playwright/
+artifacts/playwright/*
+!artifacts/playwright/action_payload.json
+!artifacts/playwright/shot-0-title-start.png
+!artifacts/playwright/shot-1-stage-one-route.png
+!artifacts/playwright/shot-2-beat-pulse-bend.png
+!artifacts/playwright/shot-3-paused.png
+!artifacts/playwright/shot-4-final-clear.png
+!artifacts/playwright/shot-5-reset-title.png
+!artifacts/playwright/state-3-paused.json
+.vercel/
