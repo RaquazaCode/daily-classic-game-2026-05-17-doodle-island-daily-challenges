@@ -1,0 +1,212 @@
+{
+  "before": {
+    "mode": "running",
+    "elapsedMs": 14525,
+    "timeLeftMs": 69475,
+    "score": 2644,
+    "combo": 1,
+    "bestCombo": 12,
+    "finalBonus": 0,
+    "pointer": {
+      "x": 640,
+      "y": 360,
+      "down": false
+    },
+    "cards": [
+      {
+        "id": "clean-jumps",
+        "title": "Clean Jump Card",
+        "description": "Perfect-jump 3 hurdles in Sprint Shrine.",
+        "completed": true
+      },
+      {
+        "id": "bullseye-lanterns",
+        "title": "Lantern Bullseye Card",
+        "description": "Land a bullseye in Archery Grove.",
+        "completed": false
+      },
+      {
+        "id": "rapids-trim",
+        "title": "Rapids Trim Card",
+        "description": "Boost through 3 glowing river gates in Swim Rapids.",
+        "completed": false
+      }
+    ],
+    "stageResults": [
+      {
+        "id": "sprint-shrine",
+        "name": "Sprint Shrine",
+        "score": 2516,
+        "detail": "6 ribbons, 3 perfect jumps, 0 hits"
+      }
+    ],
+    "eventLog": [
+      {
+        "atMs": 10212.666666666655,
+        "text": "Arrow released"
+      },
+      {
+        "atMs": 10864.333333333301,
+        "text": "Lantern tagged +112"
+      },
+      {
+        "atMs": 10914.666666666633,
+        "text": "Arrow released"
+      },
+      {
+        "atMs": 11666.66666666661,
+        "text": "Arrow drifted wide -24"
+      },
+      {
+        "atMs": 11850.666666666604,
+        "text": "Arrow released"
+      },
+      {
+        "atMs": 12602.66666666658,
+        "text": "Arrow drifted wide -24"
+      },
+      {
+        "atMs": 13722.666666666546,
+        "text": "Arrow released"
+      },
+      {
+        "atMs": 14441.33333333319,
+        "text": "Lantern tagged +112"
+      }
+    ],
+    "stage": {
+      "index": 2,
+      "total": 3,
+      "id": "archery-grove",
+      "name": "Archery Grove",
+      "type": "archery",
+      "objective": "Track moving lanterns and fire when the reticle settles.",
+      "accent": "#6c9dff",
+      "introMs": 0,
+      "elapsedMs": 6586,
+      "shots": 6,
+      "hits": 2,
+      "bullseyes": 0,
+      "targetsTotal": 6,
+      "target": {
+        "id": "archery-2",
+        "x": 1046,
+        "y": 336.9860241360435,
+        "radius": 42,
+        "index": 3
+      },
+      "arrow": null
+    },
+    "player": {
+      "x": 254,
+      "y": 448.45200000000006,
+      "lane": null,
+      "jumpActive": false
+    }
+  },
+  "after": {
+    "mode": "paused",
+    "elapsedMs": 14525,
+    "timeLeftMs": 69475,
+    "score": 2644,
+    "combo": 1,
+    "bestCombo": 12,
+    "finalBonus": 0,
+    "pointer": {
+      "x": 640,
+      "y": 360,
+      "down": false
+    },
+    "cards": [
+      {
+        "id": "clean-jumps",
+        "title": "Clean Jump Card",
+        "description": "Perfect-jump 3 hurdles in Sprint Shrine.",
+        "completed": true
+      },
+      {
+        "id": "bullseye-lanterns",
+        "title": "Lantern Bullseye Card",
+        "description": "Land a bullseye in Archery Grove.",
+        "completed": false
+      },
+      {
+        "id": "rapids-trim",
+        "title": "Rapids Trim Card",
+        "description": "Boost through 3 glowing river gates in Swim Rapids.",
+        "completed": false
+      }
+    ],
+    "stageResults": [
+      {
+        "id": "sprint-shrine",
+        "name": "Sprint Shrine",
+        "score": 2516,
+        "detail": "6 ribbons, 3 perfect jumps, 0 hits"
+      }
+    ],
+    "eventLog": [
+      {
+        "atMs": 10864.333333333301,
+        "text": "Lantern tagged +112"
+      },
+      {
+        "atMs": 10914.666666666633,
+        "text": "Arrow released"
+      },
+      {
+        "atMs": 11666.66666666661,
+        "text": "Arrow drifted wide -24"
+      },
+      {
+        "atMs": 11850.666666666604,
+        "text": "Arrow released"
+      },
+      {
+        "atMs": 12602.66666666658,
+        "text": "Arrow drifted wide -24"
+      },
+      {
+        "atMs": 13722.666666666546,
+        "text": "Arrow released"
+      },
+      {
+        "atMs": 14441.33333333319,
+        "text": "Lantern tagged +112"
+      },
+      {
+        "atMs": 14524.999999999854,
+        "text": "Festival paused"
+      }
+    ],
+    "stage": {
+      "index": 2,
+      "total": 3,
+      "id": "archery-grove",
+      "name": "Archery Grove",
+      "type": "archery",
+      "objective": "Track moving lanterns and fire when the reticle settles.",
+      "accent": "#6c9dff",
+      "introMs": 0,
+      "elapsedMs": 6586,
+      "shots": 6,
+      "hits": 2,
+      "bullseyes": 0,
+      "targetsTotal": 6,
+      "target": {
+        "id": "archery-2",
+        "x": 1046,
+        "y": 336.9860241360435,
+        "radius": 42,
+        "index": 3
+      },
+      "arrow": null
+    },
+    "player": {
+      "x": 254,
+      "y": 448.45200000000006,
+      "lane": null,
+      "jumpActive": false
+    }
+  }
+}

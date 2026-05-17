@@ -6,10 +6,11 @@ artifacts/*
 artifacts/playwright/*
 !artifacts/playwright/action_payload.json
 !artifacts/playwright/shot-0-title-start.png
-!artifacts/playwright/shot-1-stage-one-route.png
-!artifacts/playwright/shot-2-beat-pulse-bend.png
+!artifacts/playwright/shot-1-sprint-shrine.png
+!artifacts/playwright/shot-2-archery-grove.png
 !artifacts/playwright/shot-3-paused.png
-!artifacts/playwright/shot-4-final-clear.png
-!artifacts/playwright/shot-5-reset-title.png
+!artifacts/playwright/shot-4-swim-rapids.png
+!artifacts/playwright/shot-5-festival-finish.png
+!artifacts/playwright/shot-6-reset-title.png
 !artifacts/playwright/state-3-paused.json
 .vercel/
