@@ -1,0 +1,2410 @@
+{
+  "steps": [
+    {
+      "buttons": [
+        "enter"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 1
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "p"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 10
+    },
+    {
+      "buttons": [
+        "p"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 1
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "up"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "space"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "down"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 7
+    },
+    {
+      "buttons": [
+        "r"
+      ],
+      "mouse_x": 640,
+      "mouse_y": 360,
+      "frames": 1
+    }
+  ]
+}
